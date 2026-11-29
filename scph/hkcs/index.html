@@ -17,9 +17,10 @@
     .brand span { display: block; color: #555; font-size: .9rem; letter-spacing: 0; font-weight: 400; }
     .bar { background: #50758c; }
     .nav-links { max-width: 1200px; margin: auto; padding: 0 1.25rem; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
-    .nav-links a { color: #fff; display: block; padding: .9rem .7rem; font-weight: 700; text-decoration: none; }
+    .nav-links a { color: #fff; display: inline-flex; align-items: center; gap: .5rem; padding: .9rem .7rem; font-weight: 700; text-decoration: none; }
     .nav-links a:hover, .nav-links a[aria-current] { background: #36566a; text-decoration: underline; text-underline-offset: .3rem; }
-    .nav-links a:focus-visible { outline-color: #fff; outline-offset: -4px; }
+    .nav-links a:focus-visible { outline: 3px solid #fff; outline-offset: -4px; }
+    .icon { width: 1.15rem; height: 1.15rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     main { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
     .crumb { color: #365e6a; font-size: .9rem; margin-bottom: 1.4rem; }
     h1, h2 { color: #4a4a4a; line-height: 1.2; }
@@ -38,19 +39,19 @@
   </style>
 </head>
 <body>
-  <div class="utility"><strong>Draft for team review</strong> · Anyone with the link can view this page</div>
+  <div class="utility"><strong>Summit County Analytics Review</strong> · Publicly accessible</div>
   <header>
     <div class="masthead"><div class="brand">SUMMIT COUNTY <span>Public Health data preview</span></div></div>
     <nav class="bar" aria-label="Public Health navigation"><div class="nav-links">
-      <a href="../">Dashboard hub</a>
-      <a href="./" aria-current="page">Healthy Kids Survey · Draft</a>
-      <a href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php">Annual Public Health Data · Published</a>
+      <a href="../"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M5 10v10h14V10M9 20v-6h6v6"/></svg>Dashboard hub</a>
+      <a href="./" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h4M9 12h7M9 16h7"/></svg>Healthy Kids Survey</a>
+      <a href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-5M12 17V6M17 17V9"/></svg>Annual Public Health Data</a>
     </div></nav>
   </header>
   <main>
     <div class="crumb"><a href="../">Public Health demo hub</a> / Healthy Kids Colorado Survey</div>
     <h1>Sandbox Demo Environment – SCPH Healthy Kids Colorado Survey</h1>
-    <div class="notice"><p><strong>Draft for team review.</strong> This page is publicly accessible and hosted on GitHub Pages.</p><p>The embedded annual dashboard is an existing design reference. It is not an HKCS dashboard.</p></div>
+    <div class="notice"><p><strong>Status: Draft.</strong> This page is for team review and is publicly accessible on GitHub Pages.</p><p>The embedded annual dashboard is an existing design reference. It is not an HKCS dashboard.</p></div>
     <div class="layout">
       <section aria-labelledby="reference-heading">
         <h2 id="reference-heading">Annual dashboard design reference</h2>
