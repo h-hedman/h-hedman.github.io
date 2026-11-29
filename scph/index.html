@@ -15,7 +15,11 @@
     .masthead { max-width: 1200px; padding: 1.5rem 1.25rem; margin: auto; }
     .brand { color: #4a4a4a; font-weight: 700; letter-spacing: .04em; font-size: 1.2rem; }
     .brand span { display: block; color: #555; font-size: .9rem; letter-spacing: 0; font-weight: 400; }
-    .bar { background: #50758c; color: #fff; padding: .85rem max(1.25rem, calc((100% - 1200px) / 2)); font-weight: 700; }
+    .bar { background: #50758c; }
+    .nav-links { max-width: 1200px; margin: auto; padding: 0 1.25rem; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+    .nav-links a { color: #fff; display: block; padding: .9rem .7rem; font-weight: 700; text-decoration: none; }
+    .nav-links a:hover, .nav-links a[aria-current] { background: #36566a; text-decoration: underline; text-underline-offset: .3rem; }
+    .nav-links a:focus-visible { outline-color: #fff; outline-offset: -4px; }
     main { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
     .crumb { color: #365e6a; font-size: .9rem; margin-bottom: 1.4rem; }
     h1, h2 { color: #4a4a4a; line-height: 1.2; }
@@ -42,7 +46,10 @@
   <div class="utility">Draft previews</div>
   <header>
     <div class="masthead"><div class="brand">SUMMIT COUNTY <span>Public Health data previews</span></div></div>
-    <div class="bar">Public Health</div>
+    <nav class="bar" aria-label="Public Health navigation"><div class="nav-links">
+      <a href="./" aria-current="page">Draft project previews</a>
+      <a href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php">Official county dashboards</a>
+    </div></nav>
   </header>
   <main>
     <div class="crumb">Public Health / Demo Environment</div>
