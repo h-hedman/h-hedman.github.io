@@ -10,7 +10,7 @@
     * { box-sizing: border-box; }
     body { margin: 0; background: #fff; line-height: 1.5; }
     .utility { background: #fff4d8; color: #4b3b17; padding: .7rem max(1.25rem, calc((100% - 1200px) / 2)); font-size: 1rem; }
-    .masthead { max-width: 1120px; padding: 1.5rem 1.25rem; margin: auto; }
+    .masthead { max-width: 1200px; padding: 1.5rem 1.25rem; margin: auto; }
     .brand { color: #4a4a4a; font-weight: 700; letter-spacing: .04em; font-size: 1.2rem; }
     .brand span { display: block; color: #555; font-size: .9rem; letter-spacing: 0; font-weight: 400; }
     .bar { background: #50758c; }
@@ -19,7 +19,7 @@
     .nav-links a:hover, .nav-links a[aria-current] { background: #36566a; text-decoration: underline; text-underline-offset: .3rem; }
     .nav-links a:focus-visible { outline: 3px solid #fff; outline-offset: -4px; }
     .icon { width: 1.15rem; height: 1.15rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-    main { max-width: 1120px; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+    main { max-width: 1200px; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
     h1 { color: #4a4a4a; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.2; margin: 0 0 .8rem; }
     .intro { color: #45545d; font-size: 1.1rem; margin: 0 0 2rem; }
     .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1rem; max-width: 900px; }
@@ -35,7 +35,7 @@
     .main-link { text-decoration: none; }
     .status-link { align-self: flex-start; margin-top: .65rem; font-size: .95rem; }
     footer { border-top: 1px solid #ddd; padding: 1.5rem 1.25rem; color: #4a4a4a; font-size: .9rem; }
-    footer div { max-width: 1080px; margin: auto; }
+    footer div { max-width: 1160px; margin: auto; }
     @media (max-width: 680px) { main { padding-top: 2rem; } .choices { grid-template-columns: 1fr; } .choice { min-height: 105px; } }
   </style>
 </head>
@@ -44,18 +44,18 @@
   <header>
     <div class="masthead"><div class="brand">SUMMIT COUNTY <span>Public Health dashboards</span></div></div>
     <nav class="bar" aria-label="Public Health navigation"><div class="nav-links">
-      <a href="./" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M5 10v10h14V10M9 20v-6h6v6"/></svg>Dashboard hub</a>
-      <a href="hkcs/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h4M9 12h7M9 16h7"/></svg>Healthy Kids Survey</a>
-      <a href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-5M12 17V6M17 17V9"/></svg>Annual Public Health Data</a>
+      <a href="./" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M5 10v10h14V10M9 20v-6h6v6"/></svg>Hub</a>
+      <a href="drafts/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h4M9 12h7M9 16h7"/></svg>Drafts</a>
+      <a href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-5M12 17V6M17 17V9"/></svg>Published</a>
     </div></nav>
   </header>
   <main>
     <h1>Public Health Dashboards</h1>
-    <p class="intro">Choose a dashboard to open.</p>
+    <p class="intro">Draft projects and published dashboards in one place.</p>
     <nav class="choices" aria-label="Dashboard choices">
-      <a class="choice draft" href="hkcs/"><strong>Healthy Kids Survey</strong><span>Status: Draft</span></a>
+      <a class="choice draft" href="drafts/"><strong>Draft projects</strong><span>Dashboards in development</span></a>
       <div class="choice published">
-        <a class="main-link" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><strong>Annual Public Health Data</strong><span>Status: Published</span></a>
+        <a class="main-link" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><strong>Published dashboards</strong><span>Annual Public Health Data</span></a>
         <a class="status-link" href="https://scph-analytics.shinyapps.io/scph_annual_dashboard_status/">View data update status</a>
       </div>
     </nav>
