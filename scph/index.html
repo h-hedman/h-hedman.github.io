@@ -25,6 +25,8 @@
     .choice:focus-visible { outline: 3px solid #994f00; outline-offset: 3px; }
     .choice strong { font-size: 1.35rem; line-height: 1.25; text-decoration: underline; text-underline-offset: .2rem; }
     .choice span { display: block; font-size: 1rem; margin-top: .55rem; }
+    .status-link { display: inline-block; margin: .8rem 0 0; color: #365e6a; font-size: .95rem; }
+    .status-link:focus-visible { outline: 3px solid #994f00; outline-offset: 3px; }
     footer { border-top: 1px solid #ddd; padding: 1.5rem 1.25rem; color: #4a4a4a; font-size: .9rem; }
     footer div { max-width: 1080px; margin: auto; }
     @media (max-width: 680px) { main { padding-top: 2rem; } .choices { grid-template-columns: 1fr; } .choice { min-height: 105px; } }
@@ -41,7 +43,10 @@
     <p class="intro">Choose a dashboard to open.</p>
     <nav class="choices" aria-label="Dashboard choices">
       <a class="choice draft" href="hkcs/"><strong>Healthy Kids Survey</strong><span>Draft preview · Hosted on Hayden's demo site</span></a>
-      <a class="choice" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><strong>Annual Public Health Data</strong><span>Published dashboards</span></a>
+      <div>
+        <a class="choice" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><strong>Annual Public Health Data</strong><span>Published dashboards</span></a>
+        <a class="status-link" href="https://scph-analytics.shinyapps.io/scph_annual_dashboard_status/">View data update status</a>
+      </div>
     </nav>
   </main>
   <footer><div>Summit County Public Health</div></footer>
