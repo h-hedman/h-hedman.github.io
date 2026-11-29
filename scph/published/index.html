@@ -30,6 +30,10 @@
     .project-link { display: inline-block; padding: .8rem 1rem; background: #eaf2f5; border: 1px solid #9ab4c0; border-radius: .3rem; font-size: 1.2rem; font-weight: 700; }
     .project-link:hover { background: #dbeaf0; }
     .support { margin: .65rem 0 0 1rem; color: #45545d; }
+    .support summary { width: fit-content; color: #365e6a; cursor: pointer; text-decoration: underline; }
+    .support summary:focus-visible { outline: 3px solid #994f00; outline-offset: 3px; }
+    .support ul { list-style: disc; margin: .5rem 0 0; padding-left: 1.5rem; }
+    .support li { border: 0; padding: .2rem 0; }
     footer { border-top: 1px solid #ddd; padding: 1.5rem 1.25rem; color: #4a4a4a; font-size: .9rem; }
     footer div { max-width: 1160px; margin: auto; }
     @media (max-width: 480px) { .nav-links { gap: 0; padding: 0 .5rem; } .nav-links a { padding: .8rem .55rem; } }
@@ -52,7 +56,10 @@
     <ul class="projects">
       <li>
         <a class="project-link" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php">Annual Public Health Dashboards</a>
-        <p class="support">Related: <a href="https://scph-analytics.shinyapps.io/scph_annual_dashboard_status/">Data update tracker</a></p>
+        <details class="support">
+          <summary>Related links</summary>
+          <ul><li><a href="https://scph-analytics.shinyapps.io/scph_annual_dashboard_status/">Data update tracker</a></li></ul>
+        </details>
       </li>
     </ul>
   </main>
