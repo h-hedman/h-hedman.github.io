@@ -19,14 +19,16 @@
     .intro { color: #45545d; font-size: 1.1rem; margin: 0 0 2rem; }
     .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1rem; max-width: 900px; }
     .choice { display: flex; flex-direction: column; justify-content: center; min-height: 132px; padding: 1.4rem 1.6rem; background: #50758c; color: #fff; text-decoration: none; border: 2px solid #50758c; }
-    .choice:hover { background: #36566a; border-color: #36566a; }
+    a.choice:hover { background: #36566a; border-color: #36566a; }
     .choice.draft { background: #fff4d8; color: #4b3b17; border-color: #b6872e; }
     .choice.draft:hover { background: #ffe8b3; }
     .choice:focus-visible { outline: 3px solid #994f00; outline-offset: 3px; }
     .choice strong { font-size: 1.35rem; line-height: 1.25; text-decoration: underline; text-underline-offset: .2rem; }
     .choice span { display: block; font-size: 1rem; margin-top: .55rem; }
-    .status-link { display: inline-block; margin: .8rem 0 0; color: #365e6a; font-size: .95rem; }
-    .status-link:focus-visible { outline: 3px solid #994f00; outline-offset: 3px; }
+    .choice.published a { color: #fff; }
+    .choice.published a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .main-link { text-decoration: none; }
+    .status-link { align-self: flex-start; margin-top: .65rem; font-size: .95rem; }
     footer { border-top: 1px solid #ddd; padding: 1.5rem 1.25rem; color: #4a4a4a; font-size: .9rem; }
     footer div { max-width: 1080px; margin: auto; }
     @media (max-width: 680px) { main { padding-top: 2rem; } .choices { grid-template-columns: 1fr; } .choice { min-height: 105px; } }
@@ -43,8 +45,8 @@
     <p class="intro">Choose a dashboard to open.</p>
     <nav class="choices" aria-label="Dashboard choices">
       <a class="choice draft" href="hkcs/"><strong>Healthy Kids Survey</strong><span>Draft for team review · Public link</span></a>
-      <div>
-        <a class="choice" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><strong>Annual Public Health Data</strong><span>Published dashboards</span></a>
+      <div class="choice published">
+        <a class="main-link" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><strong>Annual Public Health Data</strong><span>Published dashboards</span></a>
         <a class="status-link" href="https://scph-analytics.shinyapps.io/scph_annual_dashboard_status/">View data update status</a>
       </div>
     </nav>
