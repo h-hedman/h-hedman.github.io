@@ -26,16 +26,17 @@
     h1 { color: #4a4a4a; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.2; margin: 0 0 .8rem; }
     .intro { color: #45545d; font-size: 1.1rem; margin: 0 0 2rem; }
     .projects { list-style: none; padding: 0; margin: 0; max-width: 760px; border-top: 1px solid #cbd6dc; }
-    .projects li { border-bottom: 1px solid #cbd6dc; }
-    .projects a { display: block; padding: 1.15rem 0; font-size: 1.2rem; font-weight: 700; }
-    .projects span { display: block; color: #4a4a4a; font-size: 1rem; font-weight: 400; margin-top: .3rem; }
+    .projects li { border-bottom: 1px solid #cbd6dc; padding: 1.25rem 0; }
+    .project-link { display: inline-flex; align-items: center; gap: .75rem; font-size: 1.3rem; font-weight: 700; }
+    .project-link .icon { width: 1.4rem; height: 1.4rem; }
+    .support { margin: .65rem 0 0 2.15rem; color: #45545d; }
     footer { border-top: 1px solid #ddd; padding: 1.5rem 1.25rem; color: #4a4a4a; font-size: .9rem; }
     footer div { max-width: 1160px; margin: auto; }
     @media (max-width: 480px) { .nav-links { gap: 0; padding: 0 .5rem; } .nav-links a { padding: .8rem .55rem; } }
   </style>
 </head>
 <body>
-  <div class="utility"><strong>Summit County Public Health</strong> · Data &amp; Analytics Review</div>
+  <div class="utility"><strong>Summit County Public Health</strong> � Data &amp; Analytics Review</div>
   <header>
     <div class="masthead"><div class="brand">SUMMIT COUNTY <span>Public Health dashboards</span></div></div>
     <nav class="bar" aria-label="Public Health navigation"><div class="nav-links">
@@ -49,10 +50,12 @@
     <h1>Draft projects</h1>
     <p class="intro">Select a project to review.</p>
     <ul class="projects">
-      <li><a href="../hkcs/">Healthy Kids Survey<span>Status: Draft</span></a></li>
+      <li>
+        <a class="project-link" href="../hkcs/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h4M9 12h7M9 16h7"/></svg>Healthy Kids Survey</a>
+        <p class="support">Related: <a href="../hkcs/updates/">Project updates</a></p>
+      </li>
     </ul>
   </main>
   <footer><div>Summit County Public Health<br>Published dashboards present publicly available data in summary form.</div></footer>
 </body>
 </html>
-

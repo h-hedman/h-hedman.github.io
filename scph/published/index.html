@@ -26,17 +26,17 @@
     h1 { color: #4a4a4a; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.2; margin: 0 0 .8rem; }
     .intro { color: #45545d; font-size: 1.1rem; margin: 0 0 2rem; }
     .projects { list-style: none; padding: 0; margin: 0; max-width: 760px; border-top: 1px solid #cbd6dc; }
-    .projects li { border-bottom: 1px solid #cbd6dc; padding: 1.15rem 0; }
-    .project-link { display: inline-block; font-size: 1.2rem; font-weight: 700; }
-    .project-status { color: #4a4a4a; margin: .3rem 0 .55rem; }
-    .status-link { display: inline-block; }
+    .projects li { border-bottom: 1px solid #cbd6dc; padding: 1.25rem 0; }
+    .project-link { display: inline-flex; align-items: center; gap: .75rem; font-size: 1.3rem; font-weight: 700; }
+    .project-link .icon { width: 1.4rem; height: 1.4rem; }
+    .support { margin: .65rem 0 0 2.15rem; color: #45545d; }
     footer { border-top: 1px solid #ddd; padding: 1.5rem 1.25rem; color: #4a4a4a; font-size: .9rem; }
     footer div { max-width: 1160px; margin: auto; }
     @media (max-width: 480px) { .nav-links { gap: 0; padding: 0 .5rem; } .nav-links a { padding: .8rem .55rem; } }
   </style>
 </head>
 <body>
-  <div class="utility"><strong>Summit County Public Health</strong> · Data &amp; Analytics Review</div>
+  <div class="utility"><strong>Summit County Public Health</strong> � Data &amp; Analytics Review</div>
   <header>
     <div class="masthead"><div class="brand">SUMMIT COUNTY <span>Public Health dashboards</span></div></div>
     <nav class="bar" aria-label="Public Health navigation"><div class="nav-links">
@@ -51,13 +51,11 @@
     <p class="intro">Select a dashboard to view.</p>
     <ul class="projects">
       <li>
-        <a class="project-link" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php">Annual Public Health Data</a>
-        <p class="project-status">Status: Published</p>
-        <a class="status-link" href="https://scph-analytics.shinyapps.io/scph_annual_dashboard_status/">View data update status</a>
+        <a class="project-link" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-5M12 17V6M17 17V9"/></svg>Annual Public Health Dashboards</a>
+        <p class="support">Related: <a href="https://scph-analytics.shinyapps.io/scph_annual_dashboard_status/">Data update tracker</a></p>
       </li>
     </ul>
   </main>
   <footer><div>Summit County Public Health<br>Published dashboards present publicly available data in summary form.</div></footer>
 </body>
 </html>
-
