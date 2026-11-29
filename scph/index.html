@@ -4,76 +4,45 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Public Health Dashboard Hub | Summit County</title>
+  <title>Public Health Dashboards | Summit County</title>
   <style>
     :root { color-scheme: light; font-family: Arial, sans-serif; color: #22343f; }
     * { box-sizing: border-box; }
     body { margin: 0; background: #fff; line-height: 1.5; }
-    a { color: #365e6a; }
-    a:focus-visible { outline: 3px solid #994f00; outline-offset: 3px; }
-    .utility { background: #f5f5f5; padding: .55rem max(1.25rem, calc((100% - 1200px) / 2)); font-size: .9rem; }
-    .masthead { max-width: 1200px; padding: 1.5rem 1.25rem; margin: auto; }
+    .utility { background: #f5f5f5; padding: .55rem max(1.25rem, calc((100% - 1120px) / 2)); font-size: .9rem; }
+    .masthead { max-width: 1120px; padding: 1.5rem 1.25rem; margin: auto; }
     .brand { color: #4a4a4a; font-weight: 700; letter-spacing: .04em; font-size: 1.2rem; }
     .brand span { display: block; color: #555; font-size: .9rem; letter-spacing: 0; font-weight: 400; }
-    .bar { background: #50758c; }
-    .nav-links { max-width: 1200px; margin: auto; padding: 0 1.25rem; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
-    .nav-links a { color: #fff; display: block; padding: .9rem .7rem; font-weight: 700; text-decoration: none; }
-    .nav-links a:hover { background: #36566a; text-decoration: underline; text-underline-offset: .3rem; }
-    .nav-links a:focus-visible { outline-color: #fff; outline-offset: -4px; }
-    main { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
-    .crumb { color: #365e6a; font-size: .9rem; margin-bottom: 1.4rem; }
-    h1, h2 { color: #4a4a4a; line-height: 1.2; }
-    h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); margin: 0 0 1rem; }
-    h2 { font-size: 1.3rem; margin: 0; }
-    .intro { max-width: 760px; margin: 0 0 2.25rem; font-size: 1.08rem; }
-    section { max-width: 960px; margin: 0 0 2.75rem; scroll-margin-top: 1rem; }
-    section h2 { padding-bottom: .65rem; border-bottom: 2px solid #50758c; }
-    section p { margin: .8rem 0; }
-    .link-list { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2.5rem; }
-    .link-list li { border-bottom: 1px solid #d9e1e5; }
-    .link-list a { display: inline-block; padding: .8rem 0; font-weight: 700; }
-    .draft-link { font-weight: 700; }
+    .bar { height: 1rem; background: #50758c; }
+    main { max-width: 1120px; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+    h1 { color: #4a4a4a; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.2; margin: 0 0 .8rem; }
+    .intro { color: #45545d; font-size: 1.1rem; margin: 0 0 2rem; }
+    .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 900px; }
+    .choice { display: flex; flex-direction: column; justify-content: center; min-height: 132px; padding: 1.4rem 1.6rem; background: #50758c; color: #fff; text-decoration: none; border: 2px solid #50758c; }
+    .choice:hover { background: #36566a; border-color: #36566a; }
+    .choice:focus-visible { outline: 3px solid #994f00; outline-offset: 3px; }
+    .choice strong { font-size: 1.35rem; line-height: 1.25; text-decoration: underline; text-underline-offset: .2rem; }
+    .choice span { display: block; font-size: 1rem; margin-top: .55rem; }
     footer { border-top: 1px solid #ddd; padding: 1.5rem 1.25rem; color: #4a4a4a; font-size: .9rem; }
-    footer div { max-width: 1160px; margin: auto; }
-    @media (max-width: 720px) { .link-list { grid-template-columns: 1fr; } }
+    footer div { max-width: 1080px; margin: auto; }
+    @media (max-width: 680px) { main { padding-top: 2rem; } .choices { grid-template-columns: 1fr; } .choice { min-height: 105px; } }
   </style>
 </head>
 <body>
   <div class="utility">Summit County Public Health</div>
   <header>
     <div class="masthead"><div class="brand">SUMMIT COUNTY <span>Public Health dashboards</span></div></div>
-    <nav class="bar" aria-label="Public Health navigation"><div class="nav-links">
-      <a href="#draft-projects">Draft projects</a>
-      <a href="#published-dashboards">Published dashboards</a>
-    </div></nav>
+    <div class="bar"></div>
   </header>
   <main>
-    <div class="crumb">Public Health / Dashboard Hub</div>
-    <h1>Public Health Dashboard Hub</h1>
-    <p class="intro">Find project previews and published Summit County Public Health dashboards in one place.</p>
-    <section id="draft-projects" aria-labelledby="draft-heading">
-      <h2 id="draft-heading">Draft projects</h2>
-      <p>Previews are for review and may change as projects develop.</p>
-      <p><a class="draft-link" href="hkcs/">Healthy Kids Colorado Survey preview</a></p>
-    </section>
-    <section id="published-dashboards" aria-labelledby="published-heading">
-      <h2 id="published-heading">Published dashboards</h2>
-      <p>Open the dashboards currently linked from the <a href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php">county public health data page</a>.</p>
-      <ul class="link-list">
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiODk4MWU0ZGEtOWEzMS00YjMwLWFiMjUtYzJjZDc2Y2ViYjZmIiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Communicable Diseases &amp; Exposures</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiNWRjMWE2MGYtZmUxOS00OTQ2LWFmMzgtMTliNDM4MDRkM2QwIiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Community Nutrition</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiNmIwMzIwYzItYzc3ZS00ZDNmLTllNmYtNGRkZGQwM2UyN2VkIiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Connecting Families</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiZjJjOWRjYzctYTIxYy00ZDdkLWI5ZDUtMTBhMjVhYjJlMmU5IiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Connecting Youth</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiOWVmMGFkYjctNWMwMS00YjdmLWFhOGMtMmY5NThhMTUyMzE5IiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Environmental Health</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiYzA2M2FiNDgtOTU5OS00MGU4LWIzMjItMTE4OTM2MDE1ZDJkIiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Hearing and Vision Screenings</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiMzk5ZDM0ZGMtMzcyZS00Y2ExLTlhNTEtMzQ1NzllOTU4YTcyIiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Nicotine and Tobacco Prevention</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiMTQxZTY4MWMtNzU3MC00NDI0LWI4OGMtMWZhNDg3OTE0ODQ5IiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Nurse-Family Partnership</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiMDUxMjY3NmItZTI0NS00ZjhjLWIzNDQtMTg0ZmUzNTRkYmQ0IiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Opioid Overdose Prevention</a></li>
-        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiYTQwMmYxMTQtNjg4Ny00NDE5LWI5MjItNzZjYWJiYmIxNzhjIiwidCI6IjZmZTIxMGZiLWMxMzMtNGFjZS04Yzg4LTIxY2I0MWJmMDcxMCIsImMiOjZ9">Top Causes of Death in Summit County</a></li>
-      </ul>
-    </section>
+    <h1>Public Health Dashboards</h1>
+    <p class="intro">Choose a dashboard to open.</p>
+    <nav class="choices" aria-label="Dashboard choices">
+      <a class="choice" href="hkcs/"><strong>Healthy Kids Survey</strong><span>Draft preview</span></a>
+      <a class="choice" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><strong>Annual Public Health Data</strong><span>Published dashboards</span></a>
+    </nav>
   </main>
-  <footer><div>Summit County Public Health dashboard links</div></footer>
+  <footer><div>Summit County Public Health</div></footer>
 </body>
 </html>
 
