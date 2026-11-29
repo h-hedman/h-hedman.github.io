@@ -20,6 +20,8 @@
     .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 900px; }
     .choice { display: flex; flex-direction: column; justify-content: center; min-height: 132px; padding: 1.4rem 1.6rem; background: #50758c; color: #fff; text-decoration: none; border: 2px solid #50758c; }
     .choice:hover { background: #36566a; border-color: #36566a; }
+    .choice.draft { background: #fff4d8; color: #4b3b17; border-color: #b6872e; }
+    .choice.draft:hover { background: #ffe8b3; }
     .choice:focus-visible { outline: 3px solid #994f00; outline-offset: 3px; }
     .choice strong { font-size: 1.35rem; line-height: 1.25; text-decoration: underline; text-underline-offset: .2rem; }
     .choice span { display: block; font-size: 1rem; margin-top: .55rem; }
@@ -38,7 +40,7 @@
     <h1>Public Health Dashboards</h1>
     <p class="intro">Choose a dashboard to open.</p>
     <nav class="choices" aria-label="Dashboard choices">
-      <a class="choice" href="hkcs/"><strong>Healthy Kids Survey</strong><span>Draft preview</span></a>
+      <a class="choice draft" href="hkcs/"><strong>Healthy Kids Survey</strong><span>Draft preview · Hosted on Hayden's demo site</span></a>
       <a class="choice" href="https://www.summitcountyco.gov/services/health_human_services/public_health/data.php"><strong>Annual Public Health Data</strong><span>Published dashboards</span></a>
     </nav>
   </main>
