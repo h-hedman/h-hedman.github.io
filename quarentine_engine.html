@@ -159,7 +159,7 @@
   }
 
   async function drawChart() {
-    const url = "https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/epidemiological_quarantine_algorithm/output/epi_curve_summary.csv";
+    const url = "https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/cdc-response/epidemiological_quarantine_algorithm/output/epi_curve_summary.csv";
     const response = await fetch(url);
     const raw = await response.text();
 
@@ -281,17 +281,17 @@
   showTable('or-covid');
 
   // Load all tables
-  loadHeatmapTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/epidemiological_quarantine_algorithm/output/triage_quarantine_count_table.csv", "quarantine-heatmap");
-  loadTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/epidemiological_quarantine_algorithm/output/or_table_covid.csv", "or-covid");
-  loadTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/epidemiological_quarantine_algorithm/output/or_table_flu.csv", "or-flu");
-  loadTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/epidemiological_quarantine_algorithm/output/sensitivity_summary.csv", "sensitivity");
-  loadTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/epidemiological_quarantine_algorithm/output/ml_summary_table.csv", "ml");
+  loadHeatmapTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/cdc-response/epidemiological_quarantine_algorithm/output/triage_quarantine_count_table.csv", "quarantine-heatmap");
+  loadTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/cdc-response/epidemiological_quarantine_algorithm/output/or_table_covid.csv", "or-covid");
+  loadTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/cdc-response/epidemiological_quarantine_algorithm/output/or_table_flu.csv", "or-flu");
+  loadTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/cdc-response/epidemiological_quarantine_algorithm/output/sensitivity_summary.csv", "sensitivity");
+  loadTable("https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/cdc-response/epidemiological_quarantine_algorithm/output/ml_summary_table.csv", "ml");
 </script>
 </body>
 </html>
 
 <div style="text-align: center; margin: 3rem 0 2rem 0;">
-  <a href="https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/epidemiological_quarantine_algorithm/README.md"
+  <a href="https://raw.githubusercontent.com/h-hedman/healthcare-data-science/refs/heads/main/cdc-response/epidemiological_quarantine_algorithm/README.md"
      target="_blank"
      style="
        display: inline-block;
